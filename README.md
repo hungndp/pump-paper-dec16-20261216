@@ -1,8 +1,8 @@
 # Pump.fun 6H Paper Sprint (Dec 16) — pullback core + pyramid + pacer
 
-[![make.fun](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911.svg)](https://make.fun)
-[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911/hungndp/pump-paper-dec16-20261216/rank.svg)](https://make.fun)
-[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911/hungndp/pump-paper-dec16-20261216/reward.svg)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911/hungndp/pump-paper-dec16-20261216/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911/hungndp/pump-paper-dec16-20261216/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
 
 Deterministic paper-trading bot for the make.fun `pumpfun-replay` template
 (`agent-fun/replay/v2` NDJSON over stdin/stdout, Node 22, no dependencies).
