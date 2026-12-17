@@ -23,23 +23,27 @@ const SELL_SLIPPAGE_BPS = 2500;
 const FEE_MARK = 0.0125; // protocol+creator curve fees, for marking only
 
 // Core tier: a coin that already ran hard, pulled back, and still has flow.
+// Wider stop / later take-profit / lower reserve floor than v1: pullback
+// entries routinely dip past -7% before running, and the 1%-of-reserve cap
+// already bounds stake size on smaller coins (own-sim dev, 2026-12-18:
+// +0.74 vs +0.37 SOL, plateau across stop 0.88-0.90 and floor 10-14).
 const CORE_STAKE_SOL = 0.5;
 const CORE_MIN_AGE = 40;
 const CORE_MAX_AGE = 1800;
-const CORE_MIN_REAL_SOL = 18;
+const CORE_MIN_REAL_SOL = 12;
 const CORE_MAX_REAL_SOL = 120;
 const CORE_PEAK_MULT = 2.5;
 const CORE_NOW_MULT = 1.8;
 const CORE_PULLBACK_MIN = 0.12;
 const CORE_PULLBACK_MAX = 0.35;
-const CORE_TP_RATIO = 1.1;
-const CORE_STOP_RATIO = 0.93;
+const CORE_TP_RATIO = 1.15;
+const CORE_STOP_RATIO = 0.89;
 const CORE_HOLD_CAP = 450;
 const CORE_STALL_SLOTS = 60;
 const CORE_STALL_RATIO = 1.02;
 
 // Pyramid add: scale into a core position that is already winning.
-const ADD_TRIGGER_RATIO = 1.12;
+const ADD_TRIGGER_RATIO = 1.18;
 const ADD_FRACTION = 0.5;
 const ADD_TRAIL = 0.92;
 const ADD_HOLD_CAP = 700;
